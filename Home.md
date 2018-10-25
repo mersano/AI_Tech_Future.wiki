@@ -1,1 +1,1 @@
-<p><a href="https://www.seedsman.com/cannabis-seeds" rel="dofollow">cannabis seeds</a></p>
+Welcome
